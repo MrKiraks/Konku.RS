@@ -1,0 +1,2 @@
+# Konku.RS
+konkurs
